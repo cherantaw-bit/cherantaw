@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chernet Zelalem | Graphic Designer</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            dark: '#0B3B32', // Deep green from flyer
+                            base: '#165C4F', // Medium green
+                            accent: '#4ADE80', // Modern lime pop
+                            light: '#F0FDF4'
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Poppins', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .glass-card {
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        .gallery-item:hover .overlay {
+            opacity: 1;
+        }
+        .gallery-item:hover img {
+            transform: scale(1.05);
+        }
+    </style>
+</head>
+<body class="bg-brand-dark text-white font-sans antialiased selection:bg-brand-accent selection:text-brand-dark">
+
+    <nav class="fixed w-full z-50 glass-card border-b-0">
+        <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="text-2xl font-bold tracking-tighter">
+                CHERNET<span class="text-brand-accent">.</span>
+            </div>
+            <div class="hidden md:flex space-x-8 text-sm font-semibold">
+                <a href="#about" class="hover:text-brand-accent transition">About</a>
+                <a href="#work" class="hover:text-brand-accent transition">Selected Works</a>
+                <a href="#skills" class="hover:text-brand-accent transition">Skills</a>
+                <a href="#contact" class="px-5 py-2 bg-brand-accent text-brand-dark rounded-full hover:bg-white transition">Hire Me</a>
+            </div>
+        </div>
+    </nav>
+
+    <header class="relative pt-32 pb-20 px-6 lg:pt-48 lg:pb-32">
+        <div class="max-w-4xl mx-auto text-center">
+            <p class="text-brand-accent font-semibold tracking-widest mb-4 uppercase">Graphic Designer • Addis Ababa</p>
+            <h1 class="text-5xl md:text-7xl font-bold mb-6 leading-tight">
+                Clean Visuals.<br>
+                <span class="text-transparent bg-clip-text bg-gradient-to-r from-brand-accent to-teal-200">High-Impact</span> Solutions.
+            </h1>
+            <p class="text-gray-300 text-lg md:text-xl mb-10 max-w-2xl mx-auto">
+                I specialize in branding, print design, and social media content. I transform concepts into modern visual experiences using Adobe Photoshop & Illustrator.
+            </p>
+            <div class="flex flex-col md:flex-row justify-center gap-4">
+                <a href="#work" class="px-8 py-4 bg-white text-brand-dark font-bold rounded-lg hover:bg-brand-accent transition shadow-lg">View Portfolio</a>
+                <a href="mailto:chernetze7@gmail.com" class="px-8 py-4 border border-white/30 rounded-lg hover:bg-white/10 transition">Email Me</a>
+            </div>
+        </div>
+    </header>
+
+    <section id="work" class="py-20 bg-brand-base/30">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="flex justify-between items-end mb-12">
+                <h2 class="text-3xl md:text-4xl font-bold">Selected Works</h2>
+                <div class="hidden md:block w-32 h-1 bg-brand-accent"></div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                
+                <div class="gallery-item group relative overflow-hidden rounded-xl aspect-square cursor-pointer">
+                    <img src="https://images.unsplash.com/photo-1497935586351-b67a49e012bf?auto=format&fit=crop&w=800&q=80" alt="Coffee Brand" class="w-full h-full object-cover transition duration-500">
+                    <div class="overlay absolute inset-0 bg-brand-dark/90 opacity-0 transition duration-300 flex flex-col justify-center items-center text-center p-4">
+                        <h3 class="text-xl font-bold mb-2">Bunna Coffee</h3>
+                        <p class="text-brand-accent text-sm">Social Media Ad</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item group relative overflow-hidden rounded-xl aspect-[4/5] cursor-pointer">
+                    <img src="https://images.unsplash.com/photo-1541643600914-78b084683601?auto=format&fit=crop&w=800&q=80" alt="Perfume Design" class="w-full h-full object-cover transition duration-500">
+                    <div class="overlay absolute inset-0 bg-brand-dark/90 opacity-0 transition duration-300 flex flex-col justify-center items-center text-center p-4">
+                        <h3 class="text-xl font-bold mb-2">Azure Fragrance</h3>
+                        <p class="text-brand-accent text-sm">Product Retouching</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item group relative overflow-hidden rounded-xl aspect-square cursor-pointer">
+                    <img src="https://images.unsplash.com/photo-1620916566398-39f1143ab7be?auto=format&fit=crop&w=800&q=80" alt="Cosmetics" class="w-full h-full object-cover transition duration-500">
+                    <div class="overlay absolute inset-0 bg-brand-dark/90 opacity-0 transition duration-300 flex flex-col justify-center items-center text-center p-4">
+                        <h3 class="text-xl font-bold mb-2">Pure Skin</h3>
+                        <p class="text-brand-accent text-sm">Packaging Design</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item group relative overflow-hidden rounded-xl aspect-[4/5] cursor-pointer">
+                    <img src="https://images.unsplash.com/photo-1601050690597-df0568f70950?auto=format&fit=crop&w=800&q=80" alt="Food Ad" class="w-full h-full object-cover transition duration-500">
+                    <div class="overlay absolute inset-0 bg-brand-dark/90 opacity-0 transition duration-300 flex flex-col justify-center items-center text-center p-4">
+                        <h3 class="text-xl font-bold mb-2">Crispy Sambusa</h3>
+                        <p class="text-brand-accent text-sm">Social Media Campaign</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item group relative overflow-hidden rounded-xl aspect-square cursor-pointer">
+                    <img src="https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=800&q=80" alt="Hotel Ad" class="w-full h-full object-cover transition duration-500">
+                    <div class="overlay absolute inset-0 bg-brand-dark/90 opacity-0 transition duration-300 flex flex-col justify-center items-center text-center p-4">
+                        <h3 class="text-xl font-bold mb-2">Cherux Hotel</h3>
+                        <p class="text-brand-accent text-sm">Brand Identity</p>
+                    </div>
+                </div>
+
+                 <div class="gallery-item group relative overflow-hidden rounded-xl aspect-square cursor-pointer">
+                    <img src="https://images.unsplash.com/photo-1615486511484-92e172cc4fe0?auto=format&fit=crop&w=800&q=80" alt="Juice Splash" class="w-full h-full object-cover transition duration-500">
+                    <div class="overlay absolute inset-0 bg-brand-dark/90 opacity-0 transition duration-300 flex flex-col justify-center items-center text-center p-4">
+                        <h3 class="text-xl font-bold mb-2">Fresh Juice</h3>
+                        <p class="text-brand-accent text-sm">Photo Manipulation</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section id="skills" class="py-20">
+        <div class="max-w-6xl mx-auto px-6 flex flex-col md:flex-row gap-16 items-center">
+            <div class="w-full md:w-1/2">
+                <h2 class="text-3xl font-bold mb-6">About Me</h2>
+                <p class="text-gray-300 mb-6 leading-relaxed">
+                    I am a highly motivated and creative designer specialized in creating clean, modern visuals. My core strengths lie in branding, print design, and social media content. 
+                </p>
+                <p class="text-gray-300 mb-6">
+                    Based in <span class="text-brand-accent">Addis Ababa, Ethiopia</span>, I am available for part-time or freelance work to deliver high-impact solutions for your business.
+                </p>
+                
+                <div class="space-y-4 mt-8">
+                    <div>
+                        <div class="flex justify-between mb-1">
+                            <span class="font-semibold">Adobe Photoshop</span>
+                            <span class="text-brand-accent">95%</span>
+                        </div>
+                        <div class="w-full bg-white/10 rounded-full h-2">
+                            <div class="bg-brand-accent h-2 rounded-full" style="width: 95%"></div>
+                        </div>
+                    </div>
+                    <div>
+                        <div class="flex justify-between mb-1">
+                            <span class="font-semibold">Adobe Illustrator</span>
+                            <span class="text-brand-accent">90%</span>
+                        </div>
+                        <div class="w-full bg-white/10 rounded-full h-2">
+                            <div class="bg-brand-accent h-2 rounded-full" style="width: 90%"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="w-full md:w-1/2 grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div class="glass-card p-6 rounded-xl border-t-4 border-brand-accent">
+                    <i class="fas fa-layer-group text-3xl text-brand-accent mb-4"></i>
+                    <h3 class="font-bold text-xl mb-2">Branding</h3>
+                    <p class="text-sm text-gray-400">Logo design and complete visual identity systems.</p>
+                </div>
+                <div class="glass-card p-6 rounded-xl border-t-4 border-brand-accent">
+                    <i class="fas fa-hashtag text-3xl text-brand-accent mb-4"></i>
+                    <h3 class="font-bold text-xl mb-2">Social Media</h3>
+                    <p class="text-sm text-gray-400">High-conversion posts and ad creatives.</p>
+                </div>
+                <div class="glass-card p-6 rounded-xl border-t-4 border-brand-accent">
+                    <i class="fas fa-print text-3xl text-brand-accent mb-4"></i>
+                    <h3 class="font-bold text-xl mb-2">Print Design</h3>
+                    <p class="text-sm text-gray-400">Flyers, posters, brochures, and menus.</p>
+                </div>
+                <div class="glass-card p-6 rounded-xl border-t-4 border-brand-accent">
+                    <i class="fas fa-magic text-3xl text-brand-accent mb-4"></i>
+                    <h3 class="font-bold text-xl mb-2">Retouching</h3>
+                    <p class="text-sm text-gray-400">Advanced photo manipulation and cleaning.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer id="contact" class="bg-black/30 py-16 border-t border-white/10">
+        <div class="max-w-4xl mx-auto px-6 text-center">
+            <h2 class="text-3xl font-bold mb-8">Let's Work Together</h2>
+            <div class="flex flex-col md:flex-row justify-center gap-8 mb-12">
+                <div class="flex items-center justify-center gap-3">
+                    <div class="w-10 h-10 rounded-full bg-brand-accent flex items-center justify-center text-brand-dark">
+                        <i class="fas fa-phone"></i>
+                    </div>
+                    <span class="text-lg">0996757878</span>
+                </div>
+                <div class="flex items-center justify-center gap-3">
+                    <div class="w-10 h-10 rounded-full bg-brand-accent flex items-center justify-center text-brand-dark">
+                        <i class="fas fa-envelope"></i>
+                    </div>
+                    <span class="text-lg">chernetze7@gmail.com</span>
+                </div>
+                <div class="flex items-center justify-center gap-3">
+                    <div class="w-10 h-10 rounded-full bg-brand-accent flex items-center justify-center text-brand-dark">
+                        <i class="fas fa-map-marker-alt"></i>
+                    </div>
+                    <span class="text-lg">Addis Ababa, Ethiopia</span>
+                </div>
+            </div>
+            <p class="text-gray-500 text-sm">© 2024 Chernet Zelalem. All rights reserved.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
